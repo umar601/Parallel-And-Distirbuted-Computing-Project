@@ -1,7 +1,5 @@
 # SmogCast CCP-1, Phase 1 (CC425 PDC, Fall 2026)
 
-Group: [Group name]
-
 ## Files
 
 | File | Content |
@@ -13,8 +11,6 @@ Group: [Group name]
 | 03_Serial_Baseline/generate_smogcast_dataset.py | Instructor's generator, unmodified |
 | 03_Serial_Baseline/output/ | Sample output of our runs |
 | 04_Baseline_Performance.pdf | Timing, profile, performance model, Amdahl bound |
-| Contribution_Log.pdf | Who did what |
-| editable_word/ | Word versions of the reports |
 
 ## Requirements
 
@@ -61,4 +57,4 @@ Values not given by the client are named constants at the top of serial.cpp, tag
 
 ## AI-assistance disclosure
 
-[Edit before submitting.] Claude (Anthropic) was used to explain the brief, draft serial.cpp and draft the reports. The team ran, checked and is able to explain all of it.
+Claude (Anthropic) was used to explain the brief, draft serial.cpp and draft the reports. The team ran, checked and is able to explain all of it.
