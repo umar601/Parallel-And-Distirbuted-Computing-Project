@@ -1,7 +1,5 @@
 # SmogCast CCP-1, Phase 1 (CC425 PDC, Fall 2026)
 
-Group: [Group name]
-
 ## Files
 
 | File | Content |
@@ -13,8 +11,6 @@ Group: [Group name]
 | 03_Serial_Baseline/generate_smogcast_dataset.py | Instructor's generator, unmodified |
 | 03_Serial_Baseline/output/ | Sample output of our runs |
 | 04_Baseline_Performance.pdf | Timing, profile, performance model, Amdahl bound |
-| Contribution_Log.pdf | Who did what |
-| editable_word/ | Word versions of the reports |
 
 ## Requirements
 
@@ -55,10 +51,6 @@ On Windows PowerShell, write `.\serial.exe` instead of `serial`. On Linux or mac
 
 The same hash means a bit-identical result. `-ffp-contract=off` keeps the result the same at every optimisation level.
 
-## Assumptions
-
-Values not given by the client are named constants at the top of serial.cpp, tagged [ASSUMED], and are explained in 01_Problem_Analysis.pdf, section 5.
-
 ## AI-assistance disclosure
 
-[Edit before submitting.] Claude (Anthropic) was used to explain the brief, draft serial.cpp and draft the reports. The team ran, checked and is able to explain all of it.
+Claude was used to explain the brief, draft serial.cpp and draft the reports. The team ran, checked and is able to explain all of it.
