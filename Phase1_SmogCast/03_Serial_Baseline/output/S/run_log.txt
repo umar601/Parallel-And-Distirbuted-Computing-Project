@@ -1,9 +1,0 @@
-SmogCast serial | tier S | 120 x 120 | dx 1000 m | dt 144.000 s | 1200 steps | 1 member(s)
-timer        std::chrono::steady_clock, resolution 0.000901 s
-final hash   13e96e47122a63fe
-time [s]     total | input | stencil | reductions | output
-  minimum    1.9935 | 1.8644 | 0.0334 | 0.0102 | 0.0768
-  mean (5)   2.3058 | 2.1499 | 0.0379 | 0.0123 | 0.1053
-ns per cell update (stencil, minimum): 1.931
-outputs written to output/S/
-

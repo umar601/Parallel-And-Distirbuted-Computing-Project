@@ -1,8 +1,0 @@
-SmogCast serial | tier M | 480 x 480 | dx 250 m | dt 33.028 s | 5232 steps | 1 member(s)
-final hash   fac65c7b387e8518
-time [s]     total | input | stencil | reductions | output
-  minimum    28.9094 | 26.4971 | 1.8390 | 0.0450 | 0.5258
-  mean (5)   29.1721 | 26.7285 | 1.8570 | 0.0475 | 0.5378
-ns per cell update (stencil, minimum): 1.526
-outputs written to output/M/
-
