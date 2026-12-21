@@ -1,0 +1,8 @@
+SmogCast serial | tier ref64 | 64 x 64 | dx 1875 m | dt 257.143 s | 672 steps | 1 member(s)
+final hash   bba5217dbfb5f002
+time [s]     total | input | stencil | reductions | output
+  minimum    0.5390 | 0.4949 | 0.0031 | 0.0049 | 0.0210
+  mean (1)   0.5390 | 0.4949 | 0.0031 | 0.0049 | 0.0210
+ns per cell update (stencil, minimum): 1.134
+outputs written to output/ref64/
+
